@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="https://i.pinimg.com/736x/a4/62/62/a462620e903da941751ee6edbf9295fc.jpg">
+    <link rel="stylesheet" href="MOVIE.css">
+    <style>
+    .gallery {
+      display: flex;
+      gap: 20px; /* space between items */
+      flex-wrap: wrap; /* wraps to next line on smaller screens */
+    }
+    .item {
+      text-align: center;
+      width: 150px;
+    }
+      </style>
+</head>
+<body>
+    <section id="Azerbaijanimovies">
+    <h1>For kids</h1>
+    <div class="search-container">
+    <form action="/search" method="GET">
+      <input type="text" id="searchInput" name="query" placeholder="Search...">
+      <button onclick="goToPage()" type="submit">Search</button>
+    </form>
+  </div>
+    <div class="gallery">
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Wall E</p>
+  </div>
+  <div class="item">
+    <a href="https://rezka.ag/ua/films/drama/3907-neft-2007.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Spirited away</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/action/1013-apokalipsis-2006.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Spiderman</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/fantasy/7174-parfyumer-istoriya-odnogo-ubiycy-2006.html"><button><img src="https://lumiere-a.akamaihd.net/v1/images/p_thelionking_19752_1_0b9de87b.jpeg?region=0%2C0%2C540%2C810" alt="" width="170" height="240"></button></a>
+    <p>Lion King</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/comedy/8548-zastryal-v-lyubvi-2012.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Coco</p>
+    </div>
+    <div class="item">
+    <a href="https://hdrezka.ag/films/drama/1167-krestnyy-otec-1972.html"><button><img src="https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg" alt="" width="170" height="240"></button></a>
+    <p>Toy story</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/family/1233-malysh-1921.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/c/c0/Toy_Story_2.jpg" alt="" width="170" height="240"></button></a>
+    <p>Toy story 2</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Toy story 3</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTYzMDM4NzkxOV5BMl5BanBnXkFtZTgwNzM1Mzg2NzM@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Toy story 4</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/5/54/Yuxar%C4%B1_%28film%2C_2009%29.jpeg" alt="" width="170" height="240"></button></a>
+    <p>Up</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://lumiere-a.akamaihd.net/v1/images/p_findingnemo_19752_05271d3f.jpeg?region=0%2C0%2C540%2C810" alt="" width="170" height="240"></button></a>
+    <p>Nemo</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://lumiere-a.akamaihd.net/v1/images/p_ratatouille_19736_0814231f.jpeg?region=0%2C0%2C540%2C810" alt="" width="170" height="240"></button></a>
+    <p>Ratatouille</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT5oYECSZOpzffVbfa28lZVxdECk9ZSXrDJQ&s" alt="" width="170" height="240"></button></a>
+    <p>Monsters inc</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BOTgxMDQwMDk0OF5BMl5BanBnXkFtZTgwNjU5OTg2NDE@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Inside out</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQtYvQxxY_7g1rbdvzoJDc8bGifr-giLpH1w&s" alt="" width="170" height="240"></button></a>
+    <p>Iron Giant</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTY5OTU0OTc2NV5BMl5BanBnXkFtZTcwMzU4MDcyMQ@@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>The Incredibles</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BN2FkMTRkNTUtYTI0NC00ZjI4LWI5MzUtMDFmOGY0NmU2OGY1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Shrek</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMzNmNjQ1NmUtNzhiZS00YWE2LTg4N2ItZTA2ODdmOTMwOTQ1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Shrek 2</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BOTgyMjc3ODk2MV5BMl5BanBnXkFtZTcwMjY0MjEzMw@@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Shrek 3</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTY0OTU1NzkxMl5BMl5BanBnXkFtZTcwMzI2NDUzMw@@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Shrek 4</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZDU5MDNiMGItYjVmZi00NDUxLTg2OTktNGE0NzNlNzM4NzgyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Kong fu Panda</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/en/b/b1/Kung_Fu_Panda_2_Poster.jpg" alt="" width="170" height="240"></button></a>
+    <p>Kong fu Panda 2</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTUyNzgxNjg2M15BMl5BanBnXkFtZTgwMTY1NDI1NjE@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Kong fu Panda 3</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMDBlYzU2OGMtOGJjNi00ZGZjLWIwNjMtYzdiZjkwYWNjZDljXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Ice Age</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMjAwODg3OTAxMl5BMl5BanBnXkFtZTcwMjg2NjYyMw@@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Ice Age 2</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZWJjZDYwMjgtZDZiMy00YzcyLThjN2YtYjI1ZDQ2ZDJkOTVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Ice Age 3</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/I/71hLvTZg89L.jpg" alt="" width="170" height="240"></button></a>
+    <p>Ice Age 4</p>
+    </div>
+    </div>
+    </section>
+    <style>
+    body {      
+      margin: 0;
+      background: 
+    linear-gradient(90deg, rgb(255, 100, 214), rgb(0, 0, 0));     
+      color: white;
+    }
+  </style>
+</body>
+</html>

@@ -1,0 +1,121 @@
+body {
+    background-color: #111;
+  }
+  
+  .clapper {
+    position: relative;
+    width: 100px;
+    height: 80px;
+    animation: bounce 2s infinite;
+  }
+  .top {
+    width: 100px;
+    height: 20px;
+    background: linear-gradient(45deg, #fff 25%, #000 25%, #000 50%, #fff 50%, #fff 75%, #000 75%);
+    background-size: 20px 20px;
+    transform-origin: bottom left;
+    animation: clap 2s infinite;
+  }
+  .top1 {
+    width: 100px;
+    height: 20px;
+    background: linear-gradient(45deg, #fff 25%, #000 25%, #000 50%, #fff 50%, #fff 75%, #000 75%);
+    background-size: 20px 20px;
+    transform-origin: bottom right;
+    animation: clap1 2s infinite;
+  }
+  
+  .bottom {
+    width: 100px;
+    height: 60px;
+    background-color: #444444;
+    border: 2px solid #fff;
+    cursor: pointer;
+    
+  }
+
+  .imdbmovies{
+    cursor: pointer;
+  }
+  
+  @keyframes clap {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(-50deg); }
+  }
+  @keyframes clap1 {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(50deg); }
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+  @keyframes moveBox {
+    0% {
+      left: 0;
+      background-color: rgb(4, 0, 82);
+    }
+    50% {
+      left: 50%;
+      background-color: rgb(8, 1, 216);
+    }
+    100% {
+      left: 100%;
+      background-color: rgb(3, 0, 78);
+    }
+    
+  }
+
+.hero {
+  text-align: center;
+  padding: 20px 20px;
+  background: linear-gradient(to right, #0000004d, #000000bf);
+  font-size: 60px;
+}
+  
+  .search-container {
+      margin: 20px;
+    }
+    input[type="text"] {
+      padding: 8px;
+      width: 300px;
+      font-size: 16px;
+      background-color: #0000004a;
+      color: #ffffff;
+    }
+    button {
+      padding: 8px 12px;
+      font-size: 16px;
+      background-color: #0000004a;
+      color: #ffffff;
+    }
+
+    header {
+  background-color: #06042665;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #0026ff;
+}
+    

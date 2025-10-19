@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="https://i.pinimg.com/736x/a4/62/62/a462620e903da941751ee6edbf9295fc.jpg">
+    <link rel="stylesheet" href="MOVIE.css">
+    <style>
+    .gallery {
+      display: flex;
+      gap: 20px; /* space between items */
+      flex-wrap: wrap; /* wraps to next line on smaller screens */
+    }
+    .item {
+      text-align: center;
+      width: 150px;
+    }
+      </style>
+</head>
+<body>
+    <section id="Azerbaijanimovies">
+    <h1>Westerns</h1>
+    <div class="search-container">
+    <form action="/search" method="GET">
+      <input type="text" id="searchInput" name="query" placeholder="Search...">
+      <button onclick="goToPage()" type="submit">Search</button>
+    </form>
+  </div>
+    <div class="gallery">
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/fiction/2259-interstellar-2014.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMDgzZTgzOTEtMTllZS00ZDdjLWE4NWUtOTkwOTk0Mjk3ODA5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Eddington</p>
+  </div>
+  <div class="item">
+    <a href="https://rezka.ag/ua/films/drama/3907-neft-2007.html"><button><img src="https://m.media-amazon.com/images/M/MV5BYzkzMzVmMGItYjFmOC00MzU2LThmNDItMzY4MDRkYzM1MDZjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Rust</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/action/1013-apokalipsis-2006.html"><button><img src="https://upload.wikimedia.org/wikipedia/en/7/71/Tombstoneposter.jpeg" alt="" width="170" height="240"></button></a>
+    <p>Tombstone</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/fantasy/7174-parfyumer-istoriya-odnogo-ubiycy-2006.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Django unchained</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/comedy/8548-zastryal-v-lyubvi-2012.html"><button><img src="https://m.media-amazon.com/images/I/81keqIN-tlL._AC_UF894,1000_QL80_DpWeblab_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Good Bad Ugly</p>
+    </div>
+    <div class="item">
+    <a href="https://hdrezka.ag/films/drama/1167-krestnyy-otec-1972.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJDBSCw5oYftQhGo-_6a6K1uPfl2oRakAqzQ&s" alt="" width="170" height="240"></button></a>
+    <p>Wind river</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/family/1233-malysh-1921.html"><button><img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/88/Killers_of_the_Flower_Moon_film_poster.jpg/250px-Killers_of_the_Flower_Moon_film_poster.jpg" alt="" width="170" height="240"></button></a>
+    <p>Killers of the flowers moon</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgJgxdc7u3QEg6VEfZ9wzSfU24kFa_5pthdQ&s" alt="" width="170" height="240"></button></a>
+    <p>Revenant</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNmQyMDFjMDUtZGFiYy00MGFmLWI0MTctMzg1MTZhOThhMTFiXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>High plains drifter</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMzQ0MzE4OTUzMF5BMl5BanBnXkFtZTgwODAyNzI3NjE@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Bone Tomahawk</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMjA1MTc1NTg5NV5BMl5BanBnXkFtZTgwOTM2MDEzNzE@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>The hateful eight</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH9jhztQNNgdd8QWuyrKVr7YIgm_ieUbqcVA&s" alt="" width="170" height="240"></button></a>
+    <p>Once upon time in the west</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNzE1M2E3ZjEtYjkxMS00ZjEyLWE5YzMtMDVhMTkyYjFjOWQzXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Broke</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPjM5RjSEFXhhkcVrBcPrts1Bvl1nRL6kWQ&s" alt="" width="170" height="240"></button></a>
+    <p>Hell or high water</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5-_dlRTRk_tZom6KzakpZOsMjMk7tFdqN5A&s" alt="" width="170" height="240"></button></a>
+    <p>The magnificent seven</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTUzNTc0NTAyM15BMl5BanBnXkFtZTgwMTk1ODA5OTE@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>The magnificent seven</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BODAxNTAxMDItMzkwZS00ZTEyLWJlZmMtYTc0MGI1NDdkNWZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>The last of mochicans</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/en/4/4e/Unforgiven_2.jpg" alt="" width="170" height="240"></button></a>
+    <p>Unforgiven</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJL5Mi_n9z5Zvw1-XLONWOjfAoPGeFyQj_1A&s" alt="" width="170" height="240"></button></a>
+    <p>A fistful of dollars</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjEEDFAiFFCJHZU-lk5qrveNRHst4INmOATg&s" alt="" width="170" height="240"></button></a>
+    <p>For a few dollars more</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://play-lh.googleusercontent.com/zq4pzCIDpSRlwdNTnxsZBSM0sPdm_Af88pQKAnAU5yeoFkyOOkzxkXFeHcjKtggPZsh-hvu99Npuc9Pkskw" alt="" width="170" height="240"></button></a>
+    <p>Redeeming love</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZGI2NzY0ZTktODZkOC00Yjg1LTkxNTEtYjIzYTUxMzNkZmFkXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Gunslingers</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMuI_h-nZRJXTl-O1n1P6tboaqkPB9_UqY6g&s" alt="" width="170" height="240"></button></a>
+    <p>3:10 to Yuma</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZjNiN2NhZWYtOWI0MS00MTQxLTkzMjYtMTUwMmUwMTVlOTA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>The thicket</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEiM6-2taJrFrpJnSDHpGGDgYPo1CEzR8KqQ&s" alt="" width="170" height="240"></button></a>
+    <p>Hostiles</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BN2IzOThmNTMtODE4My00NTI1LThkOWMtNTA4MTc4NWI1NTNlXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Desperado</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH9nCFgavRhc6mCYxMWhVGR0foHYH7HSsqhw&s" alt="" width="170" height="240"></button></a>
+    <p>Rango</p>
+    </div>
+    </div>
+    </section>
+    <style>
+    body {      
+      margin: 0;
+      background: 
+      linear-gradient(90deg, rgb(255, 100, 214), rgb(0, 0, 0));  
+      color: white;
+    }
+  </style>
+</body>
+</html>

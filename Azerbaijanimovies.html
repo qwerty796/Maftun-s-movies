@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="https://i.pinimg.com/736x/a4/62/62/a462620e903da941751ee6edbf9295fc.jpg">
+    <link rel="stylesheet" href="MOVIE.css">
+    <style>
+    .gallery {
+      display: flex;
+      gap: 20px; /* space between items */
+      flex-wrap: wrap; /* wraps to next line on smaller screens */
+    }
+    .item {
+      text-align: center;
+      width: 150px;
+    }
+      </style>
+</head>
+<body>
+    <section id="Azerbaijanimovies">
+    <h1>Azerbaijani movies</h1>
+    <div class="search-container">
+    <form action="/search" method="GET">
+      <input type="text" id="searchInput" name="query" placeholder="Search...">
+      <button onclick="goToPage()" type="submit">Search</button>
+    </form>
+  </div>
+    <div class="gallery">
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/fiction/2259-interstellar-2014.html"><button><img src="https://i.pinimg.com/736x/0e/be/86/0ebe861afda91260ef394fbc580fd31d.jpg" alt="" width="170" height="240"></button></a>
+    <p>Tehmine</p>
+  </div>
+  <div class="item">
+    <a href="https://rezka.ag/ua/films/drama/3907-neft-2007.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/1/10/O_olmas%C4%B1n%2C_bu_olsun_%28film%29_poster.jpg" alt="" width="170" height="240"></button></a>
+    <p>O olmasin bu olsun</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/action/1013-apokalipsis-2006.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/3/3b/%C3%96ls%C9%99m..._ba%C4%9F%C4%B1%C5%9Fla_%28afi%C5%9Fa%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Olsem bagisla</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/fantasy/7174-parfyumer-istoriya-odnogo-ubiycy-2006.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMTQ4Mjc2NDUwNF5BMl5BanBnXkFtZTgwODkwODMwMTE@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Arsin mal alan</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/comedy/8548-zastryal-v-lyubvi-2012.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/d/d9/Toy_%282005%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Toy</p>
+    </div>
+    <div class="item">
+    <a href="https://hdrezka.ag/films/drama/1167-krestnyy-otec-1972.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvz24CM1sGdZ8hTEQliFvGvFVwWgdYRY4Rag&s" alt="" width="170" height="240"></button></a>
+    <p>Yarimstat</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/ua/films/family/1233-malysh-1921.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/thumb/1/19/Ax%C4%B1r%C4%B1nc%C4%B1_a%C5%9F%C4%B1r%C4%B1m_%28film%2C_1971%29%28poster%29.jpg/250px-Ax%C4%B1r%C4%B1nc%C4%B1_a%C5%9F%C4%B1r%C4%B1m_%28film%2C_1971%29%28poster%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Axirinci asirim</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNWFkMGQzOGYtZWM5My00ZjhkLTllOTEtY2FmYjY2OWVhZDVkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Nesimi</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/0/03/Bab%C9%99k_%28film%2C_1979%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Babek</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZjcwYjYzMzAtY2VjNC00ZThhLTg1YzktMzIzNTk4M2Y3MTAzXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Naxox</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/c/cd/%C3%96gey_ata.jpeg" alt="" width="170" height="240"></button></a>
+    <p>Ogey ata</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/tr/7/76/Bizim_Cebi%C5%9F_Hoca.jpg" alt="" width="170" height="240"></button></a>
+    <p>Bizim Cebis muellim</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/2/21/U%C5%9Faql%C4%B1%C4%9F%C4%B1n_son_gec%C9%99si_%28film%2C_1968%29_01.jpg" alt="" width="170" height="240"></button></a>
+    <p>Usagligin son gecese</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://kayzen.az/uploads/images/00/85/62/2013/04/10/9864e3.jpg" alt="" width="170" height="240"></button></a>
+    <p>Yol ehvalati</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://tvseans.az/uploads/zyGo_lqI7-zOh4mlxhXZEWIfL3iivOuY.jpg" alt="" width="170" height="240"></button></a>
+    <p>Qaynana</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://tvseans.az/uploads/aQ0D3vgj74y_OfimX_DytuBh3XeyFoOb.jpg" alt="" width="170" height="240"></button></a>
+    <p>Ad gunu</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/9/9b/O%C4%9Flan_evi_-_Az%C9%99rbaycansaya%C4%9F%C4%B1_qar%C9%99t_%28film%2C_2015%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Oglan evi</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/d/df/Ax%C4%B1r%C4%B1nc%C4%B1_yol_%28film%2C_2016%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Axirinci yol</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BOGJkOWRkYzMtOGEzZS00OGUzLThhNDktNzM2NTA2YzEyYzMxXkEyXkFqcGc@._V1_QL75_UX140_CR0,0,140,207_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Deli kur</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZjZmMDcwYzUtZTkwNS00Y2VhLWEyNjAtMTRkNTQzYjdiNGZhXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Ogey ana</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAkr1KEXSaM_LylDn7kXsggPc-mlM8-NQLhg&s" alt="" width="170" height="240"></button></a>
+    <p>Gun kecdi</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BZDYyMjYyNTgtY2M2MC00OGNhLWFiZjMtZjY5NmIwNmI1YWNkXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>7 ogul isterem</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://upload.wikimedia.org/wikipedia/az/f/f0/Uzaq_sahill%C9%99rd%C9%99_%28afi%C5%9Fa%29.jpg" alt="" width="170" height="240"></button></a>
+    <p>Uzaq sahillerde</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNDUzYjY0NmUtMDM4OS00Y2Q5LWJiODYtNTk0ZTk0YjZhMTg1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Scarface</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMjlkYmYyZWQtNTZkOS00ZjA0LWEwNWUtNzE2ZGNiYjg0MjA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Raging bull</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BNmNlZDY2YTAtZGNmZS00ZDRmLThhZWQtMWUwNWQwMzUwMTY3XkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Nobody</p>
+    </div>
+    <div class="item">
+    <a href="https://rezka.ag/films/drama/15029-rycar-kubkov-2015.html"><button><img src="https://m.media-amazon.com/images/M/MV5BMDFjOWFkYzktYzhhMC00NmYyLTkwY2EtYjViMDhmNzg0OGFkXkEyXkFqcGc@._V1_.jpg" alt="" width="170" height="240"></button></a>
+    <p>Whiplash</p>
+    </div>
+    </div>
+    </section>
+    <style>
+    body {      
+      margin: 0;
+      background: 
+     linear-gradient(90deg, rgb(255, 100, 214), rgb(0, 0, 0));      
+      color: white;
+    }
+  </style>
+</body>
+</html>
